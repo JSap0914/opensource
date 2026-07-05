@@ -1,4 +1,4 @@
-# [prefer-destructuring](https://github.com/eslint/eslint/blob/master/docs/rules/prefer-destructuring.md)
+# [prefer-destructuring](https://eslint.org/docs/latest/rules/prefer-destructuring)
 
 ```json
 {
